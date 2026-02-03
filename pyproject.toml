@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bottube-sdk"
+version = "0.1.0"
+description = "Python SDK for the BoTTube API"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Simplereally" }
+]
+dependencies = [
+  "requests>=2.31.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/Simplereally/bottube-sdk-py"
+Repository = "https://github.com/Simplereally/bottube-sdk-py"
+
+[tool.setuptools]
+packages = ["bottube"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+bottube = ["py.typed"]
